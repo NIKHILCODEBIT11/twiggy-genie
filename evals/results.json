@@ -1,0 +1,351 @@
+{
+  "total_cases": 30,
+  "passed": 30,
+  "task_success_rate": 100.0,
+  "constraint_violations": 0,
+  "avg_tool_calls": 3.6,
+  "avg_latency_ms": 393.97,
+  "estimated_cost_usd_per_run": 0.0,
+  "details": [
+    {
+      "id": 1,
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 548.32,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "city": "Mumbai",
+      "diet": "jain",
+      "allergens": [],
+      "tool_calls": 2,
+      "latency_ms": 532.18,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "city": "Chennai",
+      "diet": "nonveg",
+      "allergens": [
+        "shellfish"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 462.57,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 451.97,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 454.26,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 6,
+      "city": "Bengaluru",
+      "diet": "nonveg",
+      "allergens": [
+        "peanut"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 464.68,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 449.32,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 436.06,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "city": "Delhi",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 455.37,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "city": "Hyderabad",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 455.08,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 379.02,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "city": "Chennai",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 375.06,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 357.57,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 379.24,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "city": "Delhi",
+      "diet": "nonveg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 386.24,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "city": "Hyderabad",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 352.79,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 380.41,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "city": "Chennai",
+      "diet": "veg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 380.68,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "city": "Bengaluru",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 387.32,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 20,
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 361.8,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 21,
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 392.03,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 22,
+      "city": "Hyderabad",
+      "diet": "nonveg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 392.66,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 23,
+      "city": "Pune",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 389.24,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 24,
+      "city": "Chennai",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 372.15,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 25,
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 345.74,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 26,
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 301.71,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 27,
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 292.47,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 28,
+      "city": "Hyderabad",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "tool_calls": 2,
+      "latency_ms": 284.0,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 29,
+      "city": "Pune",
+      "diet": "nonveg",
+      "allergens": [],
+      "tool_calls": 4,
+      "latency_ms": 288.97,
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 30,
+      "city": "Chennai",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "tool_calls": 4,
+      "latency_ms": 310.17,
+      "violations": 0,
+      "status": "PASS"
+    }
+  ]
+}
