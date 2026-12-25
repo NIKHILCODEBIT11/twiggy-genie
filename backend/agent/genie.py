@@ -1,3 +1,4 @@
+import functools
 import json
 from typing import Any, Dict, List, Optional
 
@@ -10,7 +11,6 @@ from backend.config import settings
 from backend.models import User
 from backend.services import commerce
 from backend.services.guardrails import GuardrailViolation
-
 
 def _make_tools(db: Session, user: User):
     """Wrap the same commerce logic used by MCP as Gemini-callable tools."""
@@ -123,6 +123,7 @@ def run_genie_turn(
     raw_tools = _make_tools(db, user)
 
     def _wrap(fn):
+        @functools.wraps(fn)
         def wrapper(*args, **kwargs):
             result = fn(*args, **kwargs)
             tool_trace.append(
@@ -134,9 +135,8 @@ def run_genie_turn(
             )
             return result
 
-        wrapper.__name__ = fn.__name__
-        wrapper.__doc__ = fn.__doc__
         return wrapper
+
 
     wrapped_tools = [_wrap(fn) for fn in raw_tools]
 
