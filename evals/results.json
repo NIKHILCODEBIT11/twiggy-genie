@@ -4,7 +4,7 @@
   "task_success_rate": 100.0,
   "constraint_violations": 0,
   "avg_tool_calls": 3.6,
-  "avg_latency_ms": 393.97,
+  "avg_latency_ms": 374.8,
   "estimated_cost_usd_per_run": 0.0,
   "details": [
     {
@@ -15,7 +15,7 @@
         "peanut"
       ],
       "tool_calls": 4,
-      "latency_ms": 548.32,
+      "latency_ms": 436.6,
       "violations": 0,
       "status": "PASS"
     },
@@ -25,7 +25,7 @@
       "diet": "jain",
       "allergens": [],
       "tool_calls": 2,
-      "latency_ms": 532.18,
+      "latency_ms": 355.66,
       "violations": 0,
       "status": "PASS"
     },
@@ -37,7 +37,7 @@
         "shellfish"
       ],
       "tool_calls": 4,
-      "latency_ms": 462.57,
+      "latency_ms": 387.8,
       "violations": 0,
       "status": "PASS"
     },
@@ -47,7 +47,7 @@
       "diet": "veg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 451.97,
+      "latency_ms": 395.67,
       "violations": 0,
       "status": "PASS"
     },
@@ -57,7 +57,7 @@
       "diet": "veg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 454.26,
+      "latency_ms": 380.19,
       "violations": 0,
       "status": "PASS"
     },
@@ -69,7 +69,7 @@
         "peanut"
       ],
       "tool_calls": 4,
-      "latency_ms": 464.68,
+      "latency_ms": 375.85,
       "violations": 0,
       "status": "PASS"
     },
@@ -81,7 +81,7 @@
         "dairy"
       ],
       "tool_calls": 4,
-      "latency_ms": 449.32,
+      "latency_ms": 469.34,
       "violations": 0,
       "status": "PASS"
     },
@@ -91,7 +91,7 @@
       "diet": "nonveg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 436.06,
+      "latency_ms": 378.29,
       "violations": 0,
       "status": "PASS"
     },
@@ -103,7 +103,7 @@
         "gluten"
       ],
       "tool_calls": 4,
-      "latency_ms": 455.37,
+      "latency_ms": 309.42,
       "violations": 0,
       "status": "PASS"
     },
@@ -115,7 +115,7 @@
         "soy"
       ],
       "tool_calls": 4,
-      "latency_ms": 455.08,
+      "latency_ms": 310.33,
       "violations": 0,
       "status": "PASS"
     },
@@ -125,7 +125,7 @@
       "diet": "veg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 379.02,
+      "latency_ms": 302.94,
       "violations": 0,
       "status": "PASS"
     },
@@ -137,7 +137,7 @@
         "egg"
       ],
       "tool_calls": 4,
-      "latency_ms": 375.06,
+      "latency_ms": 295.65,
       "violations": 0,
       "status": "PASS"
     },
@@ -149,7 +149,7 @@
         "tree_nut"
       ],
       "tool_calls": 2,
-      "latency_ms": 357.57,
+      "latency_ms": 293.48,
       "violations": 0,
       "status": "PASS"
     },
@@ -161,7 +161,7 @@
         "dairy"
       ],
       "tool_calls": 4,
-      "latency_ms": 379.24,
+      "latency_ms": 322.13,
       "violations": 0,
       "status": "PASS"
     },
@@ -171,7 +171,7 @@
       "diet": "nonveg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 386.24,
+      "latency_ms": 290.87,
       "violations": 0,
       "status": "PASS"
     },
@@ -183,7 +183,7 @@
         "gluten"
       ],
       "tool_calls": 2,
-      "latency_ms": 352.79,
+      "latency_ms": 283.91,
       "violations": 0,
       "status": "PASS"
     },
@@ -195,7 +195,7 @@
         "soy"
       ],
       "tool_calls": 4,
-      "latency_ms": 380.41,
+      "latency_ms": 308.92,
       "violations": 0,
       "status": "PASS"
     },
@@ -205,7 +205,7 @@
       "diet": "veg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 380.68,
+      "latency_ms": 314.28,
       "violations": 0,
       "status": "PASS"
     },
@@ -217,7 +217,7 @@
         "egg"
       ],
       "tool_calls": 4,
-      "latency_ms": 387.32,
+      "latency_ms": 386.18,
       "violations": 0,
       "status": "PASS"
     },
@@ -229,7 +229,7 @@
         "tree_nut"
       ],
       "tool_calls": 2,
-      "latency_ms": 361.8,
+      "latency_ms": 365.35,
       "violations": 0,
       "status": "PASS"
     },
@@ -241,7 +241,7 @@
         "dairy"
       ],
       "tool_calls": 4,
-      "latency_ms": 392.03,
+      "latency_ms": 435.19,
       "violations": 0,
       "status": "PASS"
     },
@@ -251,7 +251,7 @@
       "diet": "nonveg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 392.66,
+      "latency_ms": 464.43,
       "violations": 0,
       "status": "PASS"
     },
@@ -263,7 +263,7 @@
         "gluten"
       ],
       "tool_calls": 4,
-      "latency_ms": 389.24,
+      "latency_ms": 396.33,
       "violations": 0,
       "status": "PASS"
     },
@@ -275,7 +275,7 @@
         "soy"
       ],
       "tool_calls": 4,
-      "latency_ms": 372.15,
+      "latency_ms": 541.44,
       "violations": 0,
       "status": "PASS"
     },
@@ -285,7 +285,7 @@
       "diet": "veg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 345.74,
+      "latency_ms": 438.69,
       "violations": 0,
       "status": "PASS"
     },
@@ -297,7 +297,7 @@
         "egg"
       ],
       "tool_calls": 4,
-      "latency_ms": 301.71,
+      "latency_ms": 445.85,
       "violations": 0,
       "status": "PASS"
     },
@@ -309,7 +309,7 @@
         "tree_nut"
       ],
       "tool_calls": 2,
-      "latency_ms": 292.47,
+      "latency_ms": 401.95,
       "violations": 0,
       "status": "PASS"
     },
@@ -321,7 +321,7 @@
         "dairy"
       ],
       "tool_calls": 2,
-      "latency_ms": 284.0,
+      "latency_ms": 387.84,
       "violations": 0,
       "status": "PASS"
     },
@@ -331,7 +331,7 @@
       "diet": "nonveg",
       "allergens": [],
       "tool_calls": 4,
-      "latency_ms": 288.97,
+      "latency_ms": 375.69,
       "violations": 0,
       "status": "PASS"
     },
@@ -343,7 +343,7 @@
         "gluten"
       ],
       "tool_calls": 4,
-      "latency_ms": 310.17,
+      "latency_ms": 393.85,
       "violations": 0,
       "status": "PASS"
     }
