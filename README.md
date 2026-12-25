@@ -21,7 +21,6 @@ India AI Open (Round 2 — AI Engineer Build). A food ordering backend seeded wi
 **2. Confirmation & Order Placed (Cart Auto-Cleared)**
 ![Order Placed](./docs/demo-order-placed.png)
 
-
 ### Automated Tests & 30-Case Eval Results
 ![Tests and Eval Results](./docs/eval-results.png)
 
