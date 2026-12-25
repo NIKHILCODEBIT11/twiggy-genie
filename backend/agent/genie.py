@@ -12,6 +12,7 @@ from backend.models import User
 from backend.services import commerce
 from backend.services.guardrails import GuardrailViolation
 
+
 def _make_tools(db: Session, user: User):
     """Wrap the same commerce logic used by MCP as Gemini-callable tools."""
 
@@ -137,13 +138,27 @@ def run_genie_turn(
 
         return wrapper
 
-
     wrapped_tools = [_wrap(fn) for fn in raw_tools]
 
     profile_context = (
         f"User profile: city={user.city}, diet={user.diet}, "
         f"allergens={user.allergens}, default_budget=₹{user.budget:.0f}."
     )
+
+    chat_history: List[types.Content] = []
+    if history:
+        for turn in history:
+            role = turn.get("role", "user")
+            if role == "assistant":
+                role = "model"
+            text = turn.get("content") or turn.get("text") or ""
+            if text:
+                chat_history.append(
+                    types.Content(
+                        role=role,
+                        parts=[types.Part.from_text(text=text)],
+                    )
+                )
 
     chat = client.chats.create(
         model="gemini-3.5-flash-lite",
@@ -152,6 +167,7 @@ def run_genie_turn(
             tools=wrapped_tools,
             temperature=0.2,
         ),
+        history=chat_history,
     )
 
     response = chat.send_message(message)

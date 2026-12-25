@@ -78,6 +78,7 @@
   <script>
     const API = "http://127.0.0.1:8000";
     let token = null;
+    let chatHistory = [];
 
     async function createSession() {
       const diet = document.getElementById("diet").value;
@@ -93,6 +94,7 @@
         });
         const data = await res.json();
         token = data.token;
+        chatHistory = [];
         document.getElementById("statusBadge").textContent = `User #${data.user_id} (${diet})`;
         addMessage("bot", `Session ready! Profile: ${diet}, allergens: [${allergens.join(", ") || "none"}], city: ${city}, budget: ₹${budget}.`);
         refreshCart();
@@ -114,10 +116,13 @@
         const res = await fetch(`${API}/api/chat`, {
           method: "POST",
           headers: { "Content-Type": "application/json", "Authorization": `Bearer ${token}` },
-          body: JSON.stringify({ message: text })
+          body: JSON.stringify({ message: text, history: chatHistory })
         });
         const data = await res.json();
-        addMessage("bot", data.reply || "(No reply)", data.tool_calls || []);
+        const reply = data.reply || "(No reply)";
+        addMessage("bot", reply, data.tool_calls || []);
+        chatHistory.push({ role: "user", content: text });
+        chatHistory.push({ role: "assistant", content: reply });
         if (data.cart) renderCart(data.cart);
       } catch (err) {
         addMessage("bot", `Error: ${err.message}`);

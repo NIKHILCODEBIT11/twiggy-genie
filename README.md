@@ -14,7 +14,13 @@ India AI Open (Round 2 — AI Engineer Build). A food ordering backend seeded wi
 ## Demo Preview
 
 ### Interactive Chat UI, Live Cart & Tool-Call Trace
-![Twiggy Genie Live Chat UI](./docs/demo-chat.png)
+
+**1. Search, Add to Cart & Budget Warning**
+![Search and Live Cart](./docs/demo-search-cart.png)
+
+**2. Confirmation & Order Placed (Cart Auto-Cleared)**
+![Order Placed](./docs/demo-order-placed.png)
+
 
 ### Automated Tests & 30-Case Eval Results
 ![Tests and Eval Results](./docs/eval-results.png)
